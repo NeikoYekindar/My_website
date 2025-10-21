@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lâm Thiên Phát - Portfolio</title>
+    <meta name="description" content="Lâm Thiên Phát - Developer, Tech Enthusiast, UI/UX Designer">
+    <meta name="author" content="Lâm Thiên Phát">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Video Background -->
+    <div class="video-background">
+        <video id="bg-video" autoplay muted loop playsinline>
+            <source src="Untitled video.mp4" type="video/mp4">
+            <source src="background-video.webm" type="video/webm">
+            <!-- Fallback for browsers that don't support video -->
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Animated Background (Fallback) -->
+    <div class="animated-bg">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+    </div>
+
+    <!-- Particles Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">NeikosYekindar</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-avatar">
+                    <img src="avatar.jpg" alt="Lam Thiện Phát" class="avatar-img">
+                    <!-- <div class="avatar-ring"></div> -->
+                </div>
+                <h1 class="hero-title">
+                    Lam Thien Phat (Neikos)
+                </h1>
+                <div class="hero-subtitle">
+                    <span class="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    💻 Developer | 🚀 Tech Enthusiast | 🎨 UI/UX Designer
+                    
+                </p>
+                <p class="hero-description">
+                    🌐 Network | 🤖 Artificial Intelligence
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-code"></i>
+                        Show Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i>
+                        Contact
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/NeikoYekindar" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/phat-lam-thien-8a4906278/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.facebook.com/Neikos.1218" target="_blank" class="social-link">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Neikos</h2>
+                <p class="section-subtitle">Discover my journey & expertise</p>
+                <div class="section-highlight">
+                    <span class="highlight-text">If you know you know</span>
+                    <div class="highlight-glow"></div>
+                </div>
+            </div>
+            
+            <div class="about-hero">
+                <div class="about-profile">
+                    <div class="profile-image-container">
+                        <img src="avatar.jpg" alt="Lam Thien Phat" class="profile-image">
+                        <div class="profile-ring"></div>
+                        <div class="profile-pulse"></div>
+                    </div>
+                    <div class="profile-info">
+                        <h3 class="profile-name">Lam Thien Phat (Neikos)</h3>
+                        <p class="profile-role">System Administrator & Developer (intern)</p>
+                        <div class="profile-stats">
+                            <!-- <div class="stat-item">
+                                <span class="stat-number">0+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div> -->
+                            <div class="stat-item">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Technologies</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-grid">
+                    <div class="about-card education-card">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Education</h3>
+                            <div class="card-highlight">Academic Excellence</div>
+                            <p style="color: aliceblue;">Student at <strong>University of Information Technology (UIT)</strong></p>
+                            <p style="color: aliceblue;">Major in Computer Network and Data Communications</p>
+                            <p style="color: aliceblue;">Focus on Network, devops & System Administration</p>
+                            <div class="card-footer">
+                                <span class="timeline">2022 - Present</span>
+                            </div>
+                        </div>
+                        <div class="card-hover-effect"></div>
+                        <div class="achievement-particles"></div>
+                    </div>
+
+                    <div class="about-card experience-card">
+                        <div class="card-icon">
+                            <i class="fas fa-code"></i>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Experience</h3>
+                            <div class="card-highlight">Technical Expertise</div>
+                            <div class="experience-list">
+                                <div class="experience-item">
+                                    <i class="fas fa-mobile-alt" style="color: aliceblue;"></i>
+                                    <span style="color: aliceblue;">Mobile App Development with Flutter & Android</span>
+                                </div>
+                                <div class="experience-item">
+                                    <i class="fas fa-server" style="color: aliceblue;"></i>
+                                    <span style="color: aliceblue;">Backend Development with Node.js & Express</span>
+                                </div>
+                                <div class="experience-item">
+                                    <i class="fas fa-cloud" style="color: aliceblue;"></i>
+                                    <span style="color: aliceblue;">Cloud Platform Deployment & Management</span>
+                                </div>
+                                <div class="experience-item">
+                                    <i class="fas fa-cogs" style="color: aliceblue;"></i>
+                                    <span style="color: aliceblue;">System Administration & DevOps</span>
+                                </div>
+                                <div class="experience-item">
+                                    <i class="fas fa-brain" style="color: aliceblue;"></i>
+                                    <span style="color: aliceblue;">AI/ML with TensorFlow & YOLO</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-hover-effect"></div>
+                        <div class="achievement-particles"></div>
+                    </div>
+
+                    <div class="about-card passion-card">
+                        <div class="card-icon">
+                            <i class="fas fa-heart"></i>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Passion</h3>
+                            <div class="card-highlight">Drive & Vision</div>
+                            <div class="passion-items">
+                                <div class="passion-item">
+                                    <div class="passion-icon">🚀</div>
+                                    <div class="passion-text">
+                                        <strong>Innovation</strong>
+                                        <p>Creating meaningful tech products that solve real problems</p>
+                                    </div>
+                                </div>
+                                <div class="passion-item">
+                                    <div class="passion-icon">📚</div>
+                                    <div class="passion-text">
+                                        <strong>Continuous Learning</strong>
+                                        <p>Exploring and mastering new technologies & frameworks</p>
+                                    </div>
+                                </div>
+                                <div class="passion-item">
+                                    <div class="passion-icon">🎨</div>
+                                    <div class="passion-text">
+                                        <strong>Design Excellence</strong>
+                                        <p>Crafting beautiful and intuitive user experiences</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-hover-effect"></div>
+                        <div class="achievement-particles"></div>
+                    </div>
+                </div>
+
+                <!-- Achievement Banner -->
+                <div class="achievement-banner">
+                    <div class="achievement-content">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="achievement-text">
+                            <h4>Ready to Build the Future</h4>
+                            <p>Combining technical expertise with creative vision to deliver exceptional digital solutions</p>
+                        </div>
+                        <div class="achievement-cta">
+                            <a href="#projects" class="achievement-btn">
+                                View My Work
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="achievement-particles"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills</h2>
+                <p class="section-subtitle">Technologies I Use</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category programming-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item cpp-item">
+                            <i class="devicon-cplusplus-plain"></i>
+                            <span>C++</span>
+                        </div>
+                        <div class="skill-item csharp-item">
+                            <i class="devicon-csharp-plain"></i>
+                            <span>C#</span>
+                        </div>
+                        <div class="skill-item javascript-item">
+                            <i class="devicon-javascript-plain"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item python-item">
+                            <i class="devicon-python-plain"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item dart-item">
+                            <i class="devicon-dart-plain"></i>
+                            <span>Dart</span>
+                        </div>
+                        <div class="skill-item kotlin-item">
+                            <i class="devicon-kotlin-plain"></i>
+                            <span>Kotlin</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category mobile-category">
+                    <h3>Mobile Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item flutter-item">
+                            <i class="devicon-flutter-plain"></i>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="skill-item android-item">
+                            <i class="devicon-android-plain"></i>
+                            <span>Android</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category backend-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item nodejs-item">
+                            <i class="devicon-nodejs-plain"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item express-item">
+                            <i class="devicon-express-original"></i>
+                            <span>Express.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category devops-category">
+                    <h3>DevOps & Cloud</h3>
+                    <div class="skill-items">
+                        <div class="skill-item docker-item">
+                            <i class="devicon-docker-plain"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-item kubernetes-item">
+                            <i class="devicon-kubernetes-plain"></i>
+                            <span>Kubernetes</span>
+                        </div>
+                        <div class="skill-item aws-item">
+                            <i class="devicon-amazonwebservices-original"></i>
+                            <span>AWS</span>
+                        </div>
+                        <div class="skill-item gcp-item">
+                            <i class="devicon-googlecloud-plain"></i>
+                            <span>Google Cloud</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category ai-category">
+                    <h3>AI/ML</h3>
+                    <div class="skill-items">
+                        <div class="skill-item tensorflow-item">
+                            <i class="devicon-tensorflow-original"></i>
+                            <span>TensorFlow</span>
+                        </div>
+                        <div class="skill-item yolo-item">
+                            <i class="fas fa-eye"></i>
+                            <span>YOLO</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category tools-category">
+                    <h3>Tools & Network</h3>
+                    <div class="skill-items">
+                        <div class="skill-item git-item">
+                            <i class="devicon-git-plain"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item linux-item">
+                            <i class="devicon-linux-plain"></i>
+                            <span>Linux</span>
+                        </div>
+                        <div class="skill-item network-item">
+                            <i class="fas fa-network-wired"></i>
+                            <span>Packet Tracer</span>
+                        </div>
+                        <div class="skill-item security-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Wireshark</span>
+                        </div>
+                        <div class="skill-item shell-item">
+                            <i class="fas fa-terminal"></i>
+                            <span>Shell Scripting</span>
+                        </div>
+                        <div class="skill-item database-item">
+                            <i class="fas fa-database"></i>
+                            <span>Database</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dự án</h2>
+                <p class="section-subtitle">Những dự án tôi đã thực hiện</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>DuAn</h3>
+                        <p>Dự án HTML với giao diện hiện đại và responsive</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://github.com/NeikoYekindar/DuAn" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            Xem mã nguồn
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>TestChat</h3>
+                        <p>Ứng dụng chat với giao diện đẹp mắt</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <a href="https://github.com/NeikoYekindar/TestChat" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            Xem mã nguồn
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Video Player</h3>
+                        <p>Ứng dụng phát video được xây dựng bằng C#</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">.NET</span>
+                        </div>
+                        <a href="https://github.com/NeikoYekindar/Video" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            Xem mã nguồn
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>TH1 Android</h3>
+                        <p>Ứng dụng Android với các tính năng cơ bản</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Android</span>
+                            <span class="tech-tag">Java</span>
+                        </div>
+                        <a href="https://github.com/NeikoYekindar/TH1_Android" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            Xem mã nguồn
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>OOP-VOLAMTRUYENKY</h3>
+                        <p>Game RPG được phát triển bằng C++ với OOP</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">OOP</span>
+                        </div>
+                        <a href="https://github.com/NeikoYekindar/OOP-VOLAMTRUYENKY" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            Xem mã nguồn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact</h2>
+                <p class="section-subtitle">Let's connect with me</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <p>phat.lamthien@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Address</h3>
+                            <p>TP. Ho Chi Minh, Viet Nam</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>University</h3>
+                            <p>University of Information Technology</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-social">
+                    <h3>Follow me</h3>
+                    <div class="social-grid">
+                        <a href="https://github.com/NeikoYekindar" target="_blank" class="social-card">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/phat-lam-thien-8a4906278/" target="_blank" class="social-card">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://www.facebook.com/Neikos.1218" target="_blank" class="social-card">
+                            <i class="fab fa-facebook"></i>
+                            <span>Facebook</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Controls -->
+    <div class="video-controls">
+        <button class="video-control-btn" id="playPauseBtn" title="Play/Pause">
+            <i class="fas fa-pause"></i>
+        </button>
+        <button class="video-control-btn" id="muteBtn" title="Mute/Unmute">
+            <i class="fas fa-volume-up"></i>
+        </button>
+        <button class="video-control-btn" id="toggleVideoBtn" title="Toggle Video/Gradient">
+            <i class="fas fa-film"></i>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Lam Thien Phat (Neikos). Made with ❤️ in Vietnam</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

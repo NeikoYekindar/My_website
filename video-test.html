@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Test</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        
+        .video-test {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+        
+        #test-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border: 3px solid lime;
+        }
+        
+        .info {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(0,0,0,0.8);
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 400px;
+        }
+        
+        .status {
+            color: lime;
+            margin: 10px 0;
+        }
+        
+        .error {
+            color: red;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="video-test">
+        <video id="test-video" autoplay muted loop playsinline controls>
+            <source src="Untitled video.mp4" type="video/mp4">
+            Video không tải được
+        </video>
+    </div>
+    
+    <div class="info">
+        <h2>🎬 Video Test Debug</h2>
+        <div id="video-info">
+            <div class="status">Đang kiểm tra video...</div>
+        </div>
+        <button onclick="testVideo()" style="padding: 10px; margin: 10px 0; background: #333; color: white; border: 1px solid #555; cursor: pointer;">
+            🔄 Test Lại Video
+        </button>
+        <button onclick="window.open('index.html', '_blank')" style="padding: 10px; margin: 10px 0; background: #333; color: white; border: 1px solid #555; cursor: pointer;">
+            🏠 Mở Website Chính
+        </button>
+    </div>
+
+    <script>
+        const video = document.getElementById('test-video');
+        const info = document.getElementById('video-info');
+        
+        function updateInfo(message, isError = false) {
+            const div = document.createElement('div');
+            div.className = isError ? 'error' : 'status';
+            div.textContent = message;
+            info.appendChild(div);
+            console.log(message);
+        }
+        
+        function testVideo() {
+            info.innerHTML = '<div class="status">Đang kiểm tra video...</div>';
+            
+            // Check if video file exists
+            fetch('Untitled video.mp4')
+                .then(response => {
+                    if (response.ok) {
+                        updateInfo('✅ File video tồn tại');
+                        updateInfo(`📊 Kích thước file: ${(response.headers.get('content-length') / 1024 / 1024).toFixed(2)} MB`);
+                    } else {
+                        updateInfo('❌ File video không tồn tại hoặc không thể truy cập', true);
+                    }
+                })
+                .catch(err => {
+                    updateInfo('❌ Lỗi khi kiểm tra file: ' + err.message, true);
+                });
+            
+            // Video events
+            video.addEventListener('loadstart', () => {
+                updateInfo('🔄 Bắt đầu tải video...');
+            });
+            
+            video.addEventListener('loadeddata', () => {
+                updateInfo('✅ Video đã tải dữ liệu');
+                updateInfo(`📐 Kích thước: ${video.videoWidth}x${video.videoHeight}`);
+                updateInfo(`⏱️ Thời lượng: ${video.duration.toFixed(2)}s`);
+            });
+            
+            video.addEventListener('canplay', () => {
+                updateInfo('✅ Video sẵn sàng phát');
+            });
+            
+            video.addEventListener('playing', () => {
+                updateInfo('▶️ Video đang phát');
+            });
+            
+            video.addEventListener('error', (e) => {
+                updateInfo('❌ Lỗi video: ' + e.message, true);
+                updateInfo('❌ Error code: ' + video.error?.code, true);
+                updateInfo('❌ Error message: ' + video.error?.message, true);
+            });
+            
+            // Force reload
+            video.load();
+        }
+        
+        // Auto test when page loads
+        setTimeout(testVideo, 1000);
+    </script>
+</body>
+</html>
